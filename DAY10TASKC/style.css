@@ -1,0 +1,104 @@
+/*element selector*/
+body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f7fb;
+            color: #222222;
+        }
+
+        header {
+            background-color: blueviolet;
+            color: white;
+            padding: 1.2em;
+            text-align: center;
+        }
+
+/*group selector*/
+          h1, h2, h3 {
+            font-family: Arial, sans-serif;
+            margin-top: 0 0;
+        }
+
+        /*id selector*/
+         #main-content {
+            font-size: 32px;
+            margin-bottom: 5px;
+        }
+
+        /*element selector for text and links*/
+        p {
+            font-family: 16px;
+        }
+
+        a {
+            color: teal;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        /*descendant selector*/
+
+        nav ul {
+            list-style-type: none;
+            margin: 10px 0 ;
+            padding: 0;
+        }
+
+        nav ul li {
+            display: inline;
+            margin-right: 12px;
+        }
+
+        nav  a {
+            color: white;
+            text-decoration: bold;
+        }
+        /*main layout & class selectors*/
+
+        main {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+        }
+
+        section {
+            margin-bottom: 20px;
+        }
+        .card {
+            background-color: white;
+            border-radius: 8px;
+            padding: 20px;
+            border-left: 5px solid teal;
+        }
+
+        button {
+            background-color: blueviolet;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background-color: #6b21a8;
+        }
+
+        /*footer*/
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 12px 0;
+            margin-top: 30px;
+        }
+
+        footer a {
+            color: #a5f3fc
+        }
