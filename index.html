@@ -1,24 +1,43 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> Day 13 task</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Day 14 task</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body id="top">
+
+  <nav class="navbar">
+    <a href="#section1">Home</a>
+    <a href="#section2">About</a>
+    <a href="#section3"> Cards</a>
+  </nav>
+
+  <section id="section1" class="tall-section">
+    <h2>Section 1: Relative Positioning</h2>
+    
+    <div class="practice-box">Relative Box</div>
+  </section>
+
+  <section id="section2" class="tall-section">
+    <h2>Section 2: Card & Badge</h2>
+    
     <div class="card">
-        <img src="myphoto.jpg" alt="My Photo" width="300" height="300">
-        <h2>kolawole Deborah</h2>
-        <p> My name is kolawole Deborah, a graduate of YABA college of Technology making a fantastic, accessible, and semantic
-             HTML5 websites while also diverting into CSS and JavaScript.</p>
+      <span class="badge">New</span>
+      <h3>Project Card</h3>
+      <p>The badge stays pinned to the top-right corner of this card.</p>
     </div>
-    <div class="links">
-        <h3>Links</h3>
-        <ul>
-            <li><a href="https://www.linkedin.com/in/kolawole-deborah" target="_blank">LinkedIn</a></li>
-            <li><a href="https://github.com/kolawoledeborah" target="_blank">GitHub</a></li>
-        </ul>
-    </div>
+  </section>
+
+  <section id="section3" class="tall-section">/* Basic page setup */
+    <h2>Section 3: Z-Index Overlap</h2>
+    
+    <div class="overlap-box box-1">Box 1 (Back)</div>
+    <div class="overlap-box box-2">Box 2 (Front)</div>
+  </section>
+
+  <a href="#top" class="back-to-top">↑ Top</a>
+
 </body>
 </html>
