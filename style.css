@@ -1,93 +1,89 @@
-/* Basic page setup */
-body {
+/* Basic page reset */
+* {
+  box-sizing: border-box;
   margin: 0;
+  padding: 0;
+}
+
+body {
   font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
 }
 
-/* Make sections tall enough to scroll */
-.tall-section {
-  height: 700px;
+.section {
   padding: 40px 20px;
-  border-bottom: 2px solid #ccc;
 }
 
-/* Position relative moves the box from its normal spot */
-.practice-box {
-  width: 150px;
-  height: 150px;
-  background-color: #ff9800;
-  color: white;
-  padding: 15px;
-  position: relative;
-  top: 20px;
-  left: 30px;
+h2 {
+  margin-bottom: 20px;
 }
 
-/* Card acts as the anchor, badge pins to its corner */
-.card {
-  position: relative;
-  width: 300px;
-  padding: 20px;
-  border: 1px solid #ddd;
-  border-radius: 8px;
-  background-color: #f9f9f9;
-}
-
-.badge {
-  position: absolute;
-  top: 10px;
-  right: 10px;
-  background-color: #e63946;
-  color: white;
-  padding: 4px 8px;
-  font-size: 12px;
-  border-radius: 4px;
-}
-
-/* Sticky navbar stays at the top when scrolling */
+/* Flexbox Navbar */
 .navbar {
-  position: sticky;
-  top: 0;
-  z-index: 100;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
   background-color: #0b2a6b;
+  color: white;
   padding: 15px 20px;
+}
+
+/* Navigation list in a row without bullets */
+.navbar ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
 }
 
 .navbar a {
   color: white;
   text-decoration: none;
-  margin-right: 15px;
 }
 
-/* Fixed button stays in the bottom-right corner */
-.back-to-top {
-  position: fixed;
-  bottom: 20px;
-  right: 20px;
-  background-color: #0b2a6b;
-  color: white;
-  padding: 10px 15px;
-  text-decoration: none;
-  border-radius: 5px;
-}
-
-/* Z-index controls which overlapping box sits on top */
-.overlap-box {
-  width: 150px;
-  height: 150px;
+/* Practice container with 4 colored boxes */
+.practice-container {
+  display: flex;
+  justify-content: space-between; /* Try: flex-start, center, space-between */
+  align-items: center;            /* Try: stretch, center */
+  flex-direction: row;            /* Try: row, column */
+  gap: 15px;
+  height: 200px;
+  border: 2px dashed #999;
   padding: 15px;
+}
+
+.box {
+  padding: 20px;
   color: white;
-  position: relative;
+  font-weight: bold;
 }
 
-.box-1 {
-  background-color: #2a9d8f;
-  z-index: 1; /* Sits behind */
+.box-1 { background-color: #e63946; }
+.box-2 { background-color: #2a9d8f; }
+.box-3 { background-color: #e9c46a; color: #333; }
+.box-4 { background-color: #264653; }
+
+/* Row of 3 responsive service cards */
+.services {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
 }
 
-.box-2 {
-  background-color: #e76f51;
-  top: -75px;   /* Pulls Box 2 up so it overlaps Box 1 */
-  left: 50px;
-  z-index: 2;   /* Higher number brings it to the front */
+.service-card {
+  flex: 1 1 250px;
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+/* Hero heading centered both ways */
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 60vh;
+  background-color: #e8eef9;
 }

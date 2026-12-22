@@ -3,41 +3,51 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Day 14 task</title>
+  <title>Day 15 task</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body id="top">
+<body>
 
   <nav class="navbar">
-    <a href="#section1">Home</a>
-    <a href="#section2">About</a>
-    <a href="#section3"> Cards</a>
+    <div class="logo"> Deborah Oluwatunmise </div>
+    <ul>
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#practice">Practice</a></li>
+      <li><a href="#services">Services</a></li>
+    </ul>
   </nav>
 
-  <section id="section1" class="tall-section">
-    <h2>Section 1: Relative Positioning</h2>
-    
-    <div class="practice-box">Relative Box</div>
-  </section>
+  <header id="hero" class="hero">
+    <h1>Welcome to My Portfolio</h1>
+  </header>
 
-  <section id="section2" class="tall-section">
-    <h2>Section 2: Card & Badge</h2>
-    
-    <div class="card">
-      <span class="badge">New</span>
-      <h3>Project Card</h3>
-      <p>The badge stays pinned to the top-right corner of this card.</p>
+  <section id="practice" class="section">
+    <h2>Flexbox Alignment Practice</h2>
+    <div class="practice-container">
+      <div class="box box-1">Box 1</div>
+      <div class="box box-2">Box 2</div>
+      <div class="box box-3">Box 3</div>
+      <div class="box box-4">Box 4</div>
     </div>
   </section>
 
-  <section id="section3" class="tall-section">/* Basic page setup */
-    <h2>Section 3: Z-Index Overlap</h2>
-    
-    <div class="overlap-box box-1">Box 1 (Back)</div>
-    <div class="overlap-box box-2">Box 2 (Front)</div>
+  <section id="services" class="section">
+    <h2>My Services</h2>
+    <div class="services">
+      <div class="service-card">
+        <h3>HTML </h3>
+        <p>Building clean, responsive websites using HTML and CSS.</p>
+      </div>
+      <div class="service-card">
+        <h3> CSS </h3>
+        <p>Creating visually appealing and responsive designs.</p>
+      </div>
+      <div class="service-card">
+        <h3> JavaScript </h3>
+        <p>Creating interactive and dynamic web applications.</p>
+      </div>
+    </div>
   </section>
-
-  <a href="#top" class="back-to-top">↑ Top</a>
 
 </body>
 </html>
