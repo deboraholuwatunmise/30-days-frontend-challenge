@@ -1,89 +1,36 @@
-/* Basic page reset */
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
+h1 {
+  text-align: center;
+  margin-bottom: 16px;
+}
+/* Gallery Grid */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
 }
 
-body {
-  font-family: Arial, sans-serif;
-  line-height: 1.6;
-  color: #333;
-}
-
-.section {
-  padding: 40px 20px;
-}
-
-h2 {
-  margin-bottom: 20px;
-}
-
-/* Flexbox Navbar */
-.navbar {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  background-color: #0b2a6b;
-  color: white;
-  padding: 15px 20px;
-}
-
-/* Navigation list in a row without bullets */
-.navbar ul {
-  display: flex;
-  gap: 20px;
-  list-style: none;
-}
-
-.navbar a {
-  color: white;
-  text-decoration: none;
-}
-
-/* Practice container with 4 colored boxes */
-.practice-container {
-  display: flex;
-  justify-content: space-between; /* Try: flex-start, center, space-between */
-  align-items: center;            /* Try: stretch, center */
-  flex-direction: row;            /* Try: row, column */
-  gap: 15px;
+.gallery img {
+  width: 100%;
   height: 200px;
-  border: 2px dashed #999;
-  padding: 15px;
+  object-fit: cover;
 }
 
-.box {
-  padding: 20px;
-  color: white;
-  font-weight: bold;
+.gallery .featured {
+  grid-column: span 2;
 }
 
-.box-1 { background-color: #e63946; }
-.box-2 { background-color: #2a9d8f; }
-.box-3 { background-color: #e9c46a; color: #333; }
-.box-4 { background-color: #264653; }
-
-/* Row of 3 responsive service cards */
-.services {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 20px;
+/* Page Layout Grid */
+.page-layout {
+  display: grid;
+  grid-template-areas:
+    "header header"
+    "main   aside"
+    "footer footer";
+  gap: 16px;
+  margin-top: 32px;
 }
 
-.service-card {
-  flex: 1 1 250px;
-  background-color: #f9f9f9;
-  border: 1px solid #ddd;
-  border-radius: 8px;
-  padding: 20px;
-}
-
-/* Hero heading centered both ways */
-.hero {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  min-height: 60vh;
-  background-color: #e8eef9;
-}
+.page-layout header { grid-area: header; }
+.page-layout main   { grid-area: main; }
+.page-layout aside  { grid-area: aside; }
+.page-layout footer { grid-area: footer; }
