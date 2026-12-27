@@ -1,87 +1,143 @@
-/* Fluid images */
-img {
-  max-width: 100%;
-  height: auto;
+/* CSS Variables in :root for palette and font stacks */
+:root {
+  --primary: #1b4353;
+  --secondary: hsl(124, 20%, 46%);
+  --accent: hsl(22, 98%, 49%);
+  --accent-dark: hsl(22, 98%, 38%);
+  --text: #1b4353;
+  --bg: hsl(208, 71%, 96%);
+  --card-bg: #ffffff;
+  --font-body: "Montserrat", sans-serif;
+  --font-heading: "Roboto Slab", serif;
 }
 
-/* Relative units (rem and % / max-width) */
+/* Replace repeated colors and fonts with var(...) */
 body {
-  font-family: Arial, sans-serif;
+  font-family: var(--font-body);
   font-size: 1rem;
-  margin: 0;
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--text);
+  background-color: var(--bg);
 }
 
-.container {
-  width: 90%;
-  max-width: 1200px;
-  margin: 20px auto;
-}
-
-/* Phone first base styles */
-.navbar {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  background-color: #0b2a6b;
+h1 {
+  font-family: var(--font-heading);
+  font-size: 2.5rem;
+  font-weight: 700;
+  text-align: center;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  background-color: royalblue;
   color: white;
-  padding: 15px 20px;
+  padding: 16px;
+  border-radius: 8px;
 }
 
-.navbar ul {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
+h2 {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  color: var(--secondary);
+}
+
+/* Style links (nav, Back to top, etc.) with background-color, :hover, :focus-visible, :active, and transition on the normal state */
+nav ul {
   list-style: none;
   padding: 0;
-  margin: 0;
+  display: flex;
+  gap: 12px;
 }
 
-.navbar a {
-  color: white;
+nav a,
+footer a {
+  display: inline-block;
+  background-color: var(--primary);
+  color: var(--card-bg);
+  padding: 10px 20px;
+  border-radius: 8px;
   text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.3s ease, transform 0.3s ease;
 }
 
-.gallery {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 16px;
+nav a:hover,
+footer a:hover {
+  background-color: var(--accent);
+  transform: translateY(-2px);
 }
 
-.gallery img {
-  width: 100%;
-  height: 200px;
-  object-fit: cover;
+nav a:focus-visible,
+footer a:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
 }
 
-/* Tablet and up (768px) */
-@media (min-width: 768px) {
-  .navbar {
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: center;
-  }
-
-  .navbar ul {
-    flex-direction: row;
-    gap: 20px;
-  }
-
-  .gallery {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .gallery .featured {
-    grid-column: span 2;
-  }
+nav a:active,
+footer a:active {
+  transform: translateY(0);
 }
 
-/* Desktop (1024px) */
-@media (min-width: 1024px) {
-  body {
-    font-size: 1.1rem;
-  }
+/* Inline links inside main content (Email, GitHub on Contact page) */
+main a {
+  color: var(--accent);
+  font-weight: 600;
+  padding: 2px 6px;
+  border-radius: 4px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
 
-  .gallery {
-    grid-template-columns: repeat(3, 1fr);
-  }
+main a:hover {
+  background-color: var(--primary);
+  color: var(--card-bg);
+}
+
+main a:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Style the "Send Message" button on CONTACT.HTML */
+button {
+  background-color: var(--primary);
+  color: var(--card-bg);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+button:hover {
+  background-color: var(--accent);
+  transform: translateY(-2px);
+}
+
+button:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+/* Make cards lift on hover with translateY(-4px) and a stronger box-shadow */
+.card {
+  background-color: var(--card-bg);
+  color: var(--text);
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(27, 67, 83, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(27, 67, 83, 0.18);
 }
