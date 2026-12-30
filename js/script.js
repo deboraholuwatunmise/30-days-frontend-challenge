@@ -1,65 +1,47 @@
-// Arithmetic shortcuts (+= and ++)
-let points = 10;
-points += 5; // Same as points = points + 5 (now 15)
-points++;    // Adds 1 (now 16)
-console.log("Updated points:", points);
+// Step 19: Create an array of 5 hobbies, print the first item [0] and total length
+const hobbies = ["coding", "hairstyling", "reading", "music", "cooking"];
+console.log("First hobby:", hobbies[0]);
+console.log("Number of hobbies:", hobbies.length);
 
-// Comparison operators (>, <, >=, <=, ===, !==)
-console.log("10 > 5:", 10 > 5);       // true
-console.log("10 < 5:", 10 < 5);       // false
-console.log("18 >= 18:", 18 >= 18);   // true
-console.log("15 <= 10:", 15 <= 10);   // false
-console.log("5 === 5:", 5 === 5);     // true (strict equality)
-console.log("5 !== 3:", 5 !== 3);     // true (not equal)
+// Step 20: Change the array using push(), pop(), and index replacement
+hobbies.push("traveling");       // Adds "traveling" to the end
+hobbies.pop();                   // Removes the last item ("traveling")
+hobbies[1] = "wig making";       // Replaces the 2nd item (index 1)
+console.log("Updated hobbies:", hobbies);
 
-// Voting Checker (using prompt, Number, and if/else)
-const ageInput = prompt("Enter your age:");
-const age = Number(ageInput);
-
-if (!ageInput || ageInput.trim() === "" || Number.isNaN(age)) {
-  console.log("Please enter a valid number for your age.");
-} else if (age >= 18) {
-  console.log(`Age ${age}: You can vote!`);
-} else {
-  console.log(`Age ${age}: You are too young to vote.`);
+// Step 21: Write a for loop that prints numbers 1 to 10
+console.log("--- Numbers 1 to 10 ---");
+for (let i = 1; i <= 10; i++) {
+  console.log(i);
 }
 
-// Grade Program (A, B, C, D, or F)
-const scoreInput = prompt("Enter your exam score (0 - 100):");
-const score = Number(scoreInput);
-
-if (!scoreInput || scoreInput.trim() === "" || Number.isNaN(score)) {
-  console.log("Please enter a valid exam score.");
-} else if (score >= 70) {
-  console.log(`Score ${score}: Grade A`);
-} else if (score >= 60) {
-  console.log(`Score ${score}: Grade B`);
-} else if (score >= 50) {
-  console.log(`Score ${score}: Grade C`);
-} else if (score >= 45) {
-  console.log(`Score ${score}: Grade D`);
-} else {
-  console.log(`Score ${score}: Grade F`);
+// Step 22: Print the times table of a number you choose (e.g. 7 x 1 = 7 to 7 x 12 = 84)
+const tableNumber = 7;
+console.log(`--- ${tableNumber} Times Table ---`);
+for (let i = 1; i <= 12; i++) {
+  console.log(`${tableNumber} x ${i} = ${tableNumber * i}`);
 }
 
-// Logical operators (&&, ||, !)
-// 1. && (AND) - Login check
-const username = "deborah";
-const password = "123";
-if (username === "deborah" && password === "123") {
-  console.log("Login successful!");
-} else {
-  console.log("Wrong username or password.");
+// Step 23: Use a for...of loop to print every hobby in your array
+console.log("--- My Hobbies ---");
+for (const hobby of hobbies) {
+  console.log("I enjoy " + hobby);
 }
 
-// || (OR) - Weekend check
-const today = "Saturday";
-if (today === "Saturday" || today === "Sunday") {
-  console.log("It is the weekend!");
-} else {
-  console.log("It is a weekday.");
+// Step 24: Write a while loop that counts down from 5 to 1 and then prints Go!
+console.log("--- Countdown ---");
+let countdown = 5;
+while (countdown > 0) {
+  console.log(countdown);
+  countdown--;
 }
+console.log("Go!");
 
-// ! (NOT) - Flip true/false
-const isRaining = false;
-console.log("Should I go out without an umbrella?", !isRaining); // flips false to true
+// Step 25: Loop through an array of numbers and add them together to find the total
+const numbers = [10, 20, 30, 40, 50];
+let total = 0;
+
+for (const num of numbers) {
+  total = total + num; // Adds each number to total one by one (total becomes 150)
+}
+console.log("Total sum:", total);
