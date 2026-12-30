@@ -1,30 +1,65 @@
-// Print a welcome message to the browser console
-console.log("Hello, JavaScript!");
+// Arithmetic shortcuts (+= and ++)
+let points = 10;
+points += 5; // Same as points = points + 5 (now 15)
+points++;    // Adds 1 (now 16)
+console.log("Updated points:", points);
 
-// Store variables about myself using const (unchanging) and let (changing)
-// Includes a string (text), a number, and a boolean (true/false)
-const fullName = "Deborah Kolawole"; // string
-let age = 24;                        // number (change this to your real age!)
-const isDeveloper = true;            // boolean
+// Comparison operators (>, <, >=, <=, ===, !==)
+console.log("10 > 5:", 10 > 5);       // true
+console.log("10 < 5:", 10 < 5);       // false
+console.log("18 >= 18:", 18 >= 18);   // true
+console.log("15 <= 10:", 15 <= 10);   // false
+console.log("5 === 5:", 5 === 5);     // true (strict equality)
+console.log("5 !== 3:", 5 !== 3);     // true (not equal)
 
-// Check and print the data type of each variable using typeof
-console.log(typeof fullName);    // string
-console.log(typeof age);         // number
-console.log(typeof isDeveloper); // boolean
+// Voting Checker (using prompt, Number, and if/else)
+const ageInput = prompt("Enter your age:");
+const age = Number(ageInput);
 
-// Join text and variables together using a template literal (backticks ` ` and ${})
-const introMessage = `My name is ${fullName}, I am ${age} years old, and it is ${isDeveloper} that I am learning JavaScript.`;
-console.log(introMessage);
+if (!ageInput || ageInput.trim() === "" || Number.isNaN(age)) {
+  console.log("Please enter a valid number for your age.");
+} else if (age >= 18) {
+  console.log(`Age ${age}: You can vote!`);
+} else {
+  console.log(`Age ${age}: You are too young to vote.`);
+}
 
-// Practice math operators (+, -, *, /, and %)
-const currentYear = 2026;
-const birthYear = currentYear - age;          // Subtraction (-)
-const ageNextYear = age + 1;                  // Addition (+)
-const doubleAge = age * 2;                    // Multiplication (*)
-const halfAge = age / 2;                      // Division (/)
-const remainder = age % 5;                    // Remainder / Modulus (%)
+// Grade Program (A, B, C, D, or F)
+const scoreInput = prompt("Enter your exam score (0 - 100):");
+const score = Number(scoreInput);
 
-console.log(`I was born around ${birthYear}.`);
-console.log(`Next year I will be ${ageNextYear}.`);
-console.log(`Double my age is ${doubleAge}, and half my age is ${halfAge}.`);
-console.log(`The remainder when my age is divided by 5 is ${remainder}.`);
+if (!scoreInput || scoreInput.trim() === "" || Number.isNaN(score)) {
+  console.log("Please enter a valid exam score.");
+} else if (score >= 70) {
+  console.log(`Score ${score}: Grade A`);
+} else if (score >= 60) {
+  console.log(`Score ${score}: Grade B`);
+} else if (score >= 50) {
+  console.log(`Score ${score}: Grade C`);
+} else if (score >= 45) {
+  console.log(`Score ${score}: Grade D`);
+} else {
+  console.log(`Score ${score}: Grade F`);
+}
+
+// Logical operators (&&, ||, !)
+// 1. && (AND) - Login check
+const username = "deborah";
+const password = "123";
+if (username === "deborah" && password === "123") {
+  console.log("Login successful!");
+} else {
+  console.log("Wrong username or password.");
+}
+
+// || (OR) - Weekend check
+const today = "Saturday";
+if (today === "Saturday" || today === "Sunday") {
+  console.log("It is the weekend!");
+} else {
+  console.log("It is a weekday.");
+}
+
+// ! (NOT) - Flip true/false
+const isRaining = false;
+console.log("Should I go out without an umbrella?", !isRaining); // flips false to true
